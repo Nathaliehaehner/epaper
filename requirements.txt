@@ -1,0 +1,4 @@
+Pillow
+RPi.GPIO
+spidev
+git+https://github.com/waveshare/e-Paper.git#subdirectory=RaspberryPi_JetsonNano/python
