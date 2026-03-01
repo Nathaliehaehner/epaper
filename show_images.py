@@ -5,8 +5,9 @@ from PIL import Image
 try:
     from waveshare_epd import epd2in13_V4
     RASPI = True
-except ImportError:
+except ImportError as e:
     RASPI = False
+    print(f"Waveshare-Bibliothek nicht gefunden: {e}")
 
 
 def load_and_resize(image_path, width, height):
